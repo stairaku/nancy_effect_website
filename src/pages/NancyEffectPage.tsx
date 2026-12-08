@@ -1,32 +1,17 @@
+import { Link } from 'react-router-dom';
 import { PageHero } from '../components/PageHero';
 
 export function NancyEffectPage() {
   return (
     <>
-      <PageHero
-        eyebrow="Signature Methodology"
-        title="The Nancy Effect™"
-        description="[Explain Nancy's proprietary methodology, treatment philosophy and approach to results.]"
-      />
-
-      <section>
-        [Methodology overview]
-      </section>
-
-      <section>
-        [Nancy's treatment philosophy]
-      </section>
-
-      <section>
-        [Who The Nancy Effect is for]
-      </section>
-
-      <section>
-        [Selected results]
-      </section>
-
-      <section>
-        [Consultation call to action]
+      <PageHero title="The Nancy Effect™" description="Meet Nancy Luong and explore the treatments listed by Nurse Nancy Medical Aesthetics." />
+      <section className="content-section">
+        <h2>Explore the clinic</h2>
+        <p className="preview-note">Development preview · Nancy’s treatment philosophy and signature approach are pending review.</p>
+        <div className="content-actions">
+          <Link className="button-link" to="/about">About Nancy</Link>
+          <Link to="/treatments">Browse treatments</Link>
+        </div>
       </section>
     </>
   );

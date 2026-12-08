@@ -1,7 +1,7 @@
+import { Link } from 'react-router-dom';
 import { PageHero } from '../components/PageHero';
-import './ContentPages.css';
 
-const faqs = [
+const migratedFAQs = __STAKEHOLDER_PREVIEW__ ? [
   { topic: 'Wrinkle Relaxing Injections', items: [
     ['What are neuromodulators?', 'They temporarily relax targeted facial muscles to soften expression lines. The treatment plan and dosage are individualized.'],
     ['How are they different from dermal fillers?', 'Wrinkle relaxers reduce targeted muscle movement, while dermal fillers add volume.'],
@@ -21,17 +21,33 @@ const faqs = [
     ['Is there downtime?', 'Redness, swelling or peeling may occur depending on the procedure. Individual recovery varies.'],
     ['Who is a suitable candidate?', 'Suitability and contraindications should be reviewed with the treating clinician before booking.'],
   ]},
-];
+] : [];
 
 export function FAQPage() {
   return (
     <>
-      <PageHero eyebrow="Help & Information" title="Frequently Asked Questions" description="Answers to common questions about treatments at Nancy’s Medical Aesthetics." />
-      <section className="content-section">
-        {faqs.map(group => (
-          <div key={group.topic}>
-            <h2>{group.topic}</h2>
-            {group.items.map(([question, answer]) => (
+      <PageHero title="Frequently asked questions" description="Find booking and clinic information for Nurse Nancy Medical Aesthetics." />
+      <section className="content-section content-section--narrow">
+        <div className="faq-group">
+          <h2>Appointments and treatments</h2>
+          {/* REACT_LEARNING: Keep native disclosures until the controlled FAQ is ready. */}
+          <details>
+            <summary>How do I ask about an appointment?</summary>
+            <p>See <Link to="/book">booking information</Link> for the clinic’s contact options.</p>
+          </details>
+          <details>
+            <summary>Where can I find the treatment list?</summary>
+            <p>Browse the <Link to="/treatments">treatment catalog</Link>.</p>
+          </details>
+          <details>
+            <summary>Where is the clinic?</summary>
+            <p>See the address and contact options on the <Link to="/contact">contact page</Link>.</p>
+          </details>
+        </div>
+        {migratedFAQs.map(({ topic, items }) => (
+          <div className="faq-group" key={topic}>
+            <h2>{topic}</h2>
+            {items.map(([question, answer]) => (
               <details key={question}>
                 <summary>{question}</summary>
                 <p>{answer}</p>
@@ -39,7 +55,9 @@ export function FAQPage() {
             ))}
           </div>
         ))}
-        <p><em>Draft answers adapted from the original site. Medical and pricing details require clinical review.</em></p>
+        {!__STAKEHOLDER_PREVIEW__ && (
+          <p className="preview-note">Development preview · Treatment-specific answers are pending clinical review.</p>
+        )}
       </section>
     </>
   );
