@@ -1,8 +1,16 @@
-import { Link } from 'react-router-dom';
 import { PageHero } from '../components/PageHero';
-import { treatmentCategoryLabels, treatments } from '../data/treatments';
+import { treatments, type TreatmentCategory, treatmentCategoryLabels } from '../data/treatments';
+import { TreatmentCard } from '../components/TreatmentCard';
+import { useState } from 'react';
 
 export function TreatmentsPage() {
+  const [selectedCategory, setSelectedCategory] =
+    useState<TreatmentCategory | null>(null);
+
+    const filteredTreatments = selectedCategory
+      ? treatments.filter((treatment) => treatment.category === selectedCategory)
+      : treatments;
+
   return (
     <>
       <PageHero title="Treatments" description="Browse the medical aesthetics treatment catalog for Nurse Nancy Medical Aesthetics." />
@@ -11,23 +19,47 @@ export function TreatmentsPage() {
         {!__STAKEHOLDER_PREVIEW__ && (
           <p className="preview-note">Development preview · Service details and pricing are pending review.</p>
         )}
-        {/* REACT_LEARNING: Add useState category filtering here and extract the inline cards into a typed TreatmentCard. */}
-        {/* REACT_LEARNING: Add supporting hooks only where the reserved features need them. */}
-        <div className="content-grid">
-          {treatments.map((treatment) => (
-            <article className="content-card" key={treatment.slug}>
-              <p className="content-eyebrow">{treatmentCategoryLabels[treatment.category]}</p>
-              <h3>{treatment.title}</h3>
-              {treatment.review && (
-                <>
-                  <p>{treatment.review.description}</p>
-                  <p><strong>Pricing:</strong> {treatment.review.pricing}</p>
-                </>
-              )}
-              <Link to={`/treatments/${treatment.slug}`}>Explore {treatment.title}</Link>
-            </article>
+       <div
+          className="treatment-filters"
+          role="group"
+          aria-label="Filter treatments by category"
+        >
+          <button
+            type="button"
+            onClick={() => setSelectedCategory(null)}
+            aria-pressed={selectedCategory === null}
+          >
+            All
+          </button>
+
+          {Object.entries(treatmentCategoryLabels).map(([category, label]) => (
+            <button
+              type="button"
+              key={category}
+              onClick={() => setSelectedCategory(category as TreatmentCategory)}
+              aria-pressed={category === selectedCategory}
+            >
+              {label}
+            </button>
           ))}
         </div>
+        <p className="treatment-count" aria-live="polite">
+          {filteredTreatments.length}{' '}
+          {filteredTreatments.length === 1 ? 'treatment' : 'treatments'} available
+        </p>
+
+        {filteredTreatments.length === 0 ? (
+          <p>No treatments available in this category.</p>
+        ) : (
+          <div className="content-grid">
+            {filteredTreatments.map((treatment) => (
+              <TreatmentCard
+                key={treatment.slug}
+                treatment={treatment}
+              />
+            ))}
+          </div>
+        )}
       </section>
     </>
   );
