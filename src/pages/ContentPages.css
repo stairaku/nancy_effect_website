@@ -73,9 +73,14 @@
 }
 .faq-group + .faq-group { margin-block-start: var(--space-large); }
 .faq-group h2 { margin-block-end: var(--space-small); }
-.faq-group details { border-bottom: var(--border); }
-.faq-group summary { min-height: 44px; padding: .75rem .25rem; cursor: pointer; font-weight: 600; }
-.faq-group details p { padding: 0 .25rem var(--space-small); }
+.faq-item { border-bottom: var(--border); }
+.faq-item button {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; width: 100%; min-height: 44px; padding: .75rem .25rem;
+  border: none; background: transparent; color: var(--color-text);
+  font: inherit; font-size: 1rem; font-weight: 600; text-align: left; cursor: pointer;
+}
+.faq-item p { padding: 0 .25rem var(--space-small); }
 
 .stakeholder-notice {
   padding: .5rem max(var(--page-padding), calc((100% - var(--page-width)) / 2));
@@ -98,34 +103,6 @@
 .content-prose p { max-width: 65ch; }
 .content-section--narrow > h2:not(:first-child) { margin-block-start: var(--space-large); }
 .content-section--narrow > h3 { margin-block-start: var(--space-medium); }
-
-.treatment-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-bottom: 2rem;
-}
-
-.treatment-filters button {
-  padding: 0.65rem 1.25rem;
-  border: 1px solid #cfc2b8;
-  border-radius: 999px;
-  background: transparent;
-  color: #30231e;
-  font: inherit;
-  cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
-}
-
-.treatment-filters button:hover {
-  background-color: #e9e1d9;
-}
-
-.treatment-filters button[aria-pressed='true'] {
-  background-color: #30231e;
-  border-color: #30231e;
-  color: white;
-}
 
 .treatment-filters {
   display: flex;
