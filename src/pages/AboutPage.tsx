@@ -35,7 +35,7 @@ export function AboutPage() {
             ) : (
               <p>Nancy Luong is the founder of Nurse Nancy Medical Aesthetics in New Westminster, BC.</p>
             )}
-            <Link className="button-link" to="/contact">Contact the clinic</Link>
+            <Link className="button-link" to="/contact">Contact the Clinic</Link>
           </div>
         </div>
       </section>
