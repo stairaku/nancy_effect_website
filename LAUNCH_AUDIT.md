@@ -38,3 +38,10 @@ Stakeholder follow-up: Chrome verified all eight restored treatment records and 
 - [ ] Approve inquiry fields, optional marketing consent, privacy notice, consultation steps, clinic-credit policy and two-business-day response promise.
 - [ ] Implement secure submission, server-side validation, abuse prevention, failure/retry handling and confirmation only after successful receipt. Test end to end with fictional data.
 - [ ] Current form is stakeholder-only, local demo with no persistence or network submission. Do not enable real intake until approved and tested.
+
+## Treatment page content review
+- [ ] Confirm treatment areas, indications, descriptions and FAQs for all eight treatments, including off-label uses where relevant.
+- [ ] Confirm treatment_003.JPG is the correct neuromodulator result and obtain documented permission for publication; supply approved before/after photos and descriptions for remaining treatments.
+- [ ] Confirm all treatment prices, duration, downtime and minimum spend.
+- [ ] Approve shared booking policies, including refund terms, and treatment-specific applicability.
+- [ ] Verify production build excludes unapproved clinical copy and patient images, and test all treatment routes and keyboard/reduced-motion FAQ behavior.
