@@ -88,7 +88,7 @@ export const treatmentDetails: Partial<Record<string, TreatmentDetails>> = __STA
 
     At Nancy’s Medical Aesthetics, we utilize the Dermapen® 4 (DP4), which is widely considered the most advanced device on the market. It is the only Health Canada-approved microneedling device recognized as the fastest and deepest medical-grade system available today.`,
     areas: ['Uneven Texture', 'Fine Lines & Wrinkles', 'Acne Scarring', 'Enlarged Pores', 'Sun Damage', 'Hyperpigmentation & Dark Spots'],
-    resultImage: photos['../assets/images/src/assets/images/treatment_007.JPG'],
+    resultImage: photos['../assets/images/src/assets/images/microneedling-treatment.JPG'],
     resultDescription: 'Microneedling gradually transforms your skin with visible improvements in texture, firmness, and clarity. Most clients notice brighter, smoother results after just one treatment, with optimal outcomes in a series of 3–6 sessions. Adding Platelet-Rich-Plasma (PRP) to your Microneedling session speeds up the healing process and stimulates skin renewal by enhancing collagen and elastin production.',
     faqs: [... (questions('Laser & Microneedling')?? []),
     {question: 'What makes the Dermapen® 4 (DP4) different?', answer: 'The DP4 is the only Health Canada-approved microneedling device recognized as the fastest and deepest medical-grade system available. Its patented technology delivers up to 1,920 puncture channels per second and can reach depths of up to 3.0 mm, allowing it to treat everything from fine lines to deep acne scars with greater precision and less downtime than traditional rollers.'},
