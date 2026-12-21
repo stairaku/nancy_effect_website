@@ -242,3 +242,17 @@
 @media (max-width: 800px) { .shared-policy-grid { grid-template-columns: minmax(0, 1fr); } }
 
 .shared-booking-cta { background: #f7f3ee; }
+
+.financing-hero { background: var(--color-beige) center / cover no-repeat; }
+.financing-hero .content-section { padding-block: clamp(4rem, 9vw, 9rem); }
+.financing-hero h1 { font-size: clamp(2.6rem, 5vw, 4.5rem); font-weight: 400; }
+.financing-hero ul { padding-inline-start: 1.4rem; line-height: 2; }
+.financing-hero .button-link, .financing-process .button-link { margin-block-start: 2rem; min-width: min(100%, 14rem); }
+.financing-process { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); align-items: center; gap: clamp(2rem, 6vw, 6rem); }
+.financing-process > * + * { margin-block-start: 0; }
+.financing-process h2 { font-weight: 400; }
+.financing-steps { border-top: var(--border); margin-block-start: 2rem; }
+.financing-steps .faq-item button { font-size: 1rem; }
+.financing-steps .faq-item p { font-size: .875rem; }
+.financing-photo { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; filter: grayscale(1); border: 6px solid var(--color-surface); box-shadow: 0 8px 32px rgba(48,35,30,.09); }
+@media (max-width: 800px) { .financing-process { grid-template-columns: minmax(0, 1fr); } .financing-photo { max-width: 28rem; margin-inline: auto; } }
