@@ -56,6 +56,7 @@ function HeaderNavigation() {
               </div>
             </div>
           </div>
+          <NavLink to="/financing">Financing</NavLink>
           <NavLink to="/results">Results</NavLink>
           <NavLink to="/about">About Nancy</NavLink>
           <NavLink to="/faq">FAQ</NavLink>
