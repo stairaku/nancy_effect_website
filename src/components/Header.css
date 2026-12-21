@@ -60,6 +60,7 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-medium);
+  width: 66.6667%;
 }
 .site-nav__categories a { display: flex; overflow-wrap: anywhere; }
 .site-nav__category { font-weight: 600; color: var(--color-accent); }
@@ -68,7 +69,7 @@
   .site-nav { display: none; width: 100%; align-items: stretch; }
   .site-nav[data-open="true"] { display: flex; flex-direction: column; }
   .site-nav__panel { position: static; box-shadow: none; max-height: none; }
-  .site-nav__categories { grid-template-columns: 1fr; }
+  .site-nav__categories { grid-template-columns: 1fr; width: 100%; }
   .site-nav__treatments button { width: 100%; justify-content: space-between; }
   .site-nav .button-link { justify-content: center; }
 }
