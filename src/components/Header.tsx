@@ -33,7 +33,7 @@ function HeaderNavigation() {
         <button className="site-nav-toggle" type="button" ref={mobileButton}
           aria-expanded={mobileOpen} aria-controls="main-navigation"
           onClick={() => { setMobileOpen(!mobileOpen); setTreatmentsOpen(false); }}>
-          {mobileOpen ? 'Close menu' : 'Menu'}
+          {mobileOpen ? 'Close Menu' : 'Menu'}
         </button>
         <nav id="main-navigation" className="site-nav" aria-label="Main navigation" data-open={mobileOpen}>
           <NavLink to="/the-nancy-effect">The Nancy Effect</NavLink>
@@ -60,7 +60,7 @@ function HeaderNavigation() {
           <NavLink to="/about">About Nancy</NavLink>
           <NavLink to="/faq">FAQ</NavLink>
           <NavLink to="/contact">Contact</NavLink>
-          <NavLink className="button-link" to="/book">Book an appointment</NavLink>
+          <NavLink className="button-link" to="/book">Book an Appointment</NavLink>
         </nav>
       </div>
     </header>
