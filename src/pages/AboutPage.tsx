@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom';
 import injectorPhoto from '../assets/images/nancy-injector.JPG';
 import { PageMetadata } from '../components/PageMetadata';
 
-const storyPhotos = import.meta.glob<string>('../assets/images/nancy-story-*.JPG', { eager: true, query: '?url', import: 'default' });
-const storyMain = storyPhotos['../assets/images/nancy-story-laser.JPG'];
+const storyPhotos = import.meta.glob<string>(['../assets/images/nancy-story-*.JPG', '../assets/images/nancy-story-*.jpg'], { eager: true, query: '?url', import: 'default' });
+const storyMain = storyPhotos['../assets/images/nancy-story-laser.jpg'];
 const storyDetail = storyPhotos['../assets/images/nancy-story-treatment.JPG'];
 
 export function AboutPage() {
