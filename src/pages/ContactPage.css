@@ -1,0 +1,27 @@
+.clinic-visit {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+}
+
+.clinic-visit > .clinic-visit__map { margin-block-start: 0; }
+
+.clinic-visit__map iframe {
+  display: block;
+  width: 100%;
+  min-height: 200px;
+  aspect-ratio: 4 / 3;
+  border: 0;
+  background: var(--color-surface);
+  box-shadow: 0 8px 32px rgba(48, 35, 30, .12);
+}
+
+.clinic-visit__map a {
+  display: inline-block;
+  margin-block-start: var(--space-small);
+}
+
+@media (max-width: 800px) {
+  .clinic-visit { grid-template-columns: minmax(0, 1fr); }
+}

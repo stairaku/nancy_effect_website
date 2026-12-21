@@ -10,7 +10,7 @@ type TreatmentDetails = {
   bookingTitle?: string;
 };
 
-const photos = __STAKEHOLDER_PREVIEW__ ? import.meta.glob<string>('../assets/images/treatment_*.JPG', { eager: true, query: '?url', import: 'default' }) : {};
+const photos = __STAKEHOLDER_PREVIEW__ ? import.meta.glob<string>(['../assets/images/treatment_*.JPG', '../assets/images/*-treatment.JPG'], { eager: true, query: '?url', import: 'default' }) : {};
 const questions = (topic: string) => migratedFAQs.find(group => group.topic === topic)?.items.map(([question, answer]) => ({ question, answer }));
 
 // Add each treatment's approved content here, keyed by its existing slug.

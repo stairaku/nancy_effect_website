@@ -12,3 +12,8 @@ export const clinicContact = {
   instagramUrl: 'https://www.instagram.com/nurseinjectornancy/',
   hours: 'Monday–Friday, 10:00 AM–5:00 PM',
 } as const;
+
+export const clinicDirections = {
+  driving: 'Park for free on Level P2 of Westminster Centre. From the P2 entrance, turn left into the hallway to find Unit 240.',
+  transit: 'Once inside Westminster Centre, take the escalator by London Drugs or the elevator by Starbucks up to Floor 2 (P2). Turn left into the hallway to find Unit 240.',
+} as const;
