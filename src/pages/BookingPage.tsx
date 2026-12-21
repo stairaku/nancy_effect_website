@@ -57,7 +57,7 @@ function NewClientInquiry() {
 export function BookingPage() {
   return (
     <>
-      <PageHero title="Booking" description={__STAKEHOLDER_PREVIEW__ ? "All treatments are by appointment only. Walk-ins are not available." : "Contact Nurse Nancy Medical Aesthetics for appointment inquiries."} />
+      <PageHero className="page-hero--booking" title="Booking" description={__STAKEHOLDER_PREVIEW__ ? "All treatments are by appointment only. Walk-ins are not available." : "Contact Nurse Nancy Medical Aesthetics for appointment inquiries."} />
       <section className="content-section booking-layout" aria-labelledby="booking-heading">
         <div className="content-prose"><h2 id="booking-heading">How to Book Your Appointment</h2>
           <p>Contact the clinic for assistance with your appointment.</p>

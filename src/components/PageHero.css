@@ -12,3 +12,10 @@
   margin-block-start: var(--space-small);
   color: var(--color-text-soft);
 }
+
+.page-hero--booking {
+  background-image: linear-gradient(rgba(250, 249, 247, .78), rgba(250, 249, 247, .78)), url('../assets/images/booking-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
