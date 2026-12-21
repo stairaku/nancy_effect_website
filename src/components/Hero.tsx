@@ -19,7 +19,7 @@ export function Hero({ eyebrow, title, description, action }: HeroProps) {
         {action && (
           <div className="content-actions">
             <Link className="button-link" to={action.to}>{action.label}</Link>
-            <Link className="button-link hero__secondary" to="/treatments">Explore treatments</Link>
+            <Link className="button-link hero__secondary" to="/treatments">Explore Treatments</Link>
           </div>
         )}
       </div>
