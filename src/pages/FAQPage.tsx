@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { useState } from 'react';
 import { PageHero } from '../components/PageHero';
 
 const migratedFAQs = __STAKEHOLDER_PREVIEW__ ? [
@@ -24,6 +25,13 @@ const migratedFAQs = __STAKEHOLDER_PREVIEW__ ? [
 ] : [];
 
 export function FAQPage() {
+
+  const [openQuestion, setOpenQuestion] = useState<string | null>(null);
+  function toggleQuestion(questionId: string) {
+  setOpenQuestion(current =>
+    current === questionId ? null : questionId
+  );
+}
   return (
     <>
       <PageHero title="Frequently asked questions" description="Find booking and clinic information for Nurse Nancy Medical Aesthetics." />
