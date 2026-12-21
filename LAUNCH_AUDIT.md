@@ -27,3 +27,12 @@ Replace the visible development notes when their underlying launch blockers clea
 Build and lint passed on Node 22.17.1. Local Chrome checked the Vite production preview at 320, 768 and 1440 px across 19 paths, including all eight treatment details and both not-found views. The checks covered overflow, internal link destinations, metadata, booking CTAs, focus, FAQ disclosures, the favicon and the logo assets. The configured text and button colour pairs checked measured at least 5.42:1. Google Fonts was unreachable in the test environment, so visual checks used the CSS fallbacks. Production hosting and third-party handoffs remain unverified.
 
 Stakeholder follow-up: Chrome verified all eight restored treatment records and thirteen native FAQ disclosures against the Git source, along with the booking CTA and hero alignment at 320, 768 and 1440 px. A standard build and a build explicitly requested in stakeholder mode produced identical artifacts. Both retained noindex and excluded the draft strings checked.
+
+## Nancy review — booking and pricing TODOs
+
+- [ ] Confirm whether any treatment prices, packages or deposit amounts have changed.
+- [ ] Supply and verify the direct laser/microneedling booking portal URL; current CTA calls the clinic.
+- [ ] Confirm inquiry recipient, approved secure intake platform and authorized staff access. Do not assume ordinary email is appropriate for health-related information; review BC privacy obligations, retention, consent and secure transmission.
+- [ ] Approve inquiry fields, optional marketing consent, privacy notice, consultation steps, clinic-credit policy and two-business-day response promise.
+- [ ] Implement secure submission, server-side validation, abuse prevention, failure/retry handling and confirmation only after successful receipt. Test end to end with fictional data.
+- [ ] Current form is stakeholder-only, local demo with no persistence or network submission. Do not enable real intake until approved and tested.
