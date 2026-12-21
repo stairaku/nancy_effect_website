@@ -42,5 +42,15 @@ export const migratedFAQs = __STAKEHOLDER_PREVIEW__ ? [
     ['Is there any downtime after PRP?', 'You might look a little swollen post-treatment. There is possible bruising at the injection site. '],
     ['How long until I see results from PRP?', 'You might notice a glow within a few days, but the real magic happens over the next few weeks as your collagen production kicks in.']
   ]},
+  {topic: 'Lipodissolve', items: [
+    ['How is Lipodissolve different from Kybella?', 'While both are injectables used to dissolve fat, Kybella is a brand-name, FDA-approved drug specifically for the "double chin" (submental) area. Lipodissolve (often called PCDC) is a customized compound of Phosphatidylcholine and Deoxycholate. Because it is a compound, practitioners have more flexibility to use it on larger body areas like the abdomen, love handles, and thighs.'],
+    ['How many sessions will I typically need?', 'Results are cumulative. Most patients require 3 to 6 sessions per area to reach their desired goal. These appointments are usually spaced 4 to 8 weeks apart to give your body enough time to metabolize the dissolved fat and for the initial swelling to subside.'],
+    ['Is the fat loss permanent?', 'Yes. Once the fat cells are chemically destroyed and flushed out by your lymphatic system, they cannot grow back. However, the remaining fat cells in the area can still expand if you gain weight, so maintaining a stable lifestyle is key to preserving your new contours.'],
+    ['What is the downtime for Lipodissolve? ', 'You should expect significant swelling in the treated area for at least two weeks. We recommend not planning any physical activity the next day after treatment. While there is minimal "downtime" (most people return to work the following day), the area may feel tender for up to a month.'],
+    ['Are there any "lumps" after treatment?', 'It is common to feel small, firm nodules under the skin in the weeks following treatment. These are typically called post-inflammatory nodules and are actually a sign that the fat is being successfully broken down. They almost always resolve on their own within 4 to 6 weeks.'],
+    ['Can I use Lipodissolve for weight loss?', 'No. Lipodissolve is a body-contouring tool, not a weight-loss solution. It is designed for "stubborn" pockets of fat that are resistant to diet and exercise.'],
+    ['How long until I see results from Lipodissolve?', 'While everyone’s metabolism is different, you will typically begin to notice subtle changes within 4 weeks after your first session. However, the most significant results usually appear 8 to 12 weeks after your final treatment, as this gives your body ample time to fully metabolize and flush out the dissolved fat cells.']
+  ]},
+
 ] : [];
 

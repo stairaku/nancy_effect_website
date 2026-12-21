@@ -52,12 +52,63 @@ export const treatmentDetails: Partial<Record<string, TreatmentDetails>> = __STA
     heading: 'What is PRP Therapy?',
     extraDescription: 'Platelet-Rich Plasma (PRP) is a minimally invasive treatment that uses your body’s own healing properties without medications or surgery. PRP involves injecting concentrated platelets and plasma from your own blood into the injured area. Platelets and plasma are rich in growth factors and proteins that help stimulate tissue repair, reduce inflammation, and support collagen production.',
     areas:['Face','Neck', 'Nasolabial Folds', 'Tear Trough/Undereyes', 'Hair Regrowth'],
+    resultImage: photos['../assets/images/src/assets/images/treatment_007.JPG'],
     resultDescription: 'PRP works wonders naturally. These transformative injections tap into your body’s own regenerative abilities to smooth scars, tighten skin, stimulate hair growth, and rejuvenate your natural glow.',
     faqs: [...(questions('PRP PRF Injections')?? [])],
     bookingTitle: 'Want to unlock your skin\'s own healing power?',
   },
-  'fat-dissolving-injections': {},
+  'fat-dissolving-injections': {
+    heading:'What is Lipodissolve?',
+    extraDescription: 'Lipodissolve is an injectable fat-reduction treatment composed of a blend of phosphatidylcholine and deoxycholate, used to dissolve localized fat deposits and refine contours in targeted areas of the body. It works gradually to break down fat cell membranes and naturally eliminate them through the body\'s metabolic processes over time.',
+    areas: ['Double Chin', 'Upper arms', 'Tummy', 'Inner thighs', 'Back', 'Bra fat'],
+    resultImage: photos['../assets/images/src/assets/images/treatment_007.JPG'],
+    resultDescription: '',
+    faqs: [... (questions('Lipodissolve')?? [])],
+    bookingTitle: 'Ready to say goodbye to stubborn spots?',
+  },
+  'fotona-laser-skin-treatments': {
+    heading: 'What are Laser Skin Treatments?',
+    extraDescription: 'Laser skin treatments with the Fotona represent the pinnacle of dual-wavelength laser technology (Er:YAG and Nd:YAG), offering non-invasive solutions for skin tightening, resurfacing, and even hair restoration. Unlike single-purpose lasers, Fotona systems are highly versatile, allowing for precise treatments that can target both the deep foundations of the skin and the superficial surface layers. At Nancy’s Medical Aesthetics, we offer a specialized suite of Fotona treatments designed to address specific aesthetic concerns.',
+    areas: ['Advanced 5D Laser Facelift', 'Fotona4D®', 'Intraoral Nasolabial Folds Tightening', 'Tightsculpting® for Body', 'Tightsculpting® for Chin', 'SmoothEye®', 'VectorLift®', 'Micro Laser Peel', 'Deep Fractional', 'HAIRestart®', 'Benign Lesion Removal', 'Vascular Lesion Removal'],
+    resultImage: photos['../assets/images/src/assets/images/treatment_007.JPG'],
+    resultDescription: 'These results showcase the multi-dimensional impact of Fotona4D®, which works from the inside out to lift sagging skin, smooth deep wrinkles, and restore a youthful glow—all without a single needle.',
+    faqs: [... (questions('Laser & Microneedling') ?? []),
+    {question: 'What makes Fotona lasers different from other laser treatments?', answer: 'Fotona is a high-performance system that uses a dual-wavelength technology (Er:YAG and Nd:YAG). This allows us to treat multiple layers of the skin simultaneously. Unlike many lasers that only target the surface, Fotona can treat the deep connective structures and even the inside of the mouth (as seen in the Fotona4D®) to provide a more comprehensive lift and rejuvenation.'},
+    {question: 'How does Fotona compare to IPL (Intense Pulsed Light)?', answer: 'While both use light energy, they serve different purposes. IPL uses a broad spectrum of light, making it suitable for surface issues like sunspots and redness. However, it lacks the depth required to tighten skin or treat deep scars. Fotona is a focused laser that can penetrate much deeper. It offers more precision for structural changes like lifting and is generally safer for a wider range of skin tones compared to the broad-spectrum heat of IPL.'},
+    {question: 'Does the treatment hurt?', answer: 'Most Fotona treatments are very well-tolerated. Patients usually feel a sensation of gradual warmth and a light snapping or tingling on the skin. For more aggressive resurfacing treatments, a topical numbing cream can be applied to ensure the procedure remains comfortable throughout the session.'},
+    {question: 'How many sessions will I need to see results?', answer: 'For treatments like Fotona4D or SmoothEye, an initial series of 3 to 4 sessions is typically recommended, spaced about 4 to 6 weeks apart. For HAIRestart, a series of 6 sessions is common. While an immediate glow may be visible after one session, collagen takes time to grow, so the best results usually appear 2 to 3 months after the final treatment.'},
+    {question: 'Is there any downtime after Fotona?', answer: 'Yes, but downtime is generally on the lower end. You may experience 2 to 3 days of redness and mild flaking, similar to a light sunburn. Most patients return to work and normal social activities the following day.'},
+    {question: 'Is Fotona safe for darker skin tones?', answer: 'Yes. Because the specific wavelengths used in Fotona have a lower absorption rate in melanin compared to other lasers, it is much safer for individuals with olive or darker skin tones. It provides deep tightening and hair regrowth benefits without the high risk of pigment changes often associated with older laser technologies.'},
+    {question: 'How long do Fotona laser results last?', answer: 'Because Fotona stimulates the body’s natural collagen and hair growth, the results are long-lasting. For skin tightening, results typically last 9 to 12 months. A single maintenance session once a year is recommended to keep collagen levels high and combat the natural aging process.'}],
+  },
   'fotona-laser-hair-removal': { faqs: questions('Laser & Microneedling') },
-  'fotona-laser-skin-treatments': { faqs: questions('Laser & Microneedling') },
-  microneedling: { faqs: questions('Laser & Microneedling') },
+  microneedling: {
+    heading: 'What is Microneedling?',
+    extraDescription: `Microneedling is a minimally invasive skin-rejuvenation procedure that involves using a device equipped with tiny, sterile needles to create controlled "micro-injuries" on the skin's surface. These precise punctures trigger the body’s natural healing response, stimulating the production of collagen and elastin. As the skin repairs itself, it becomes firmer, smoother, and more even-toned.
+
+    At Nancy’s Medical Aesthetics, we utilize the Dermapen® 4 (DP4), which is widely considered the most advanced device on the market. It is the only Health Canada-approved microneedling device recognized as the fastest and deepest medical-grade system available today.`,
+    areas: ['Uneven Texture', 'Fine Lines & Wrinkles', 'Acne Scarring', 'Enlarged Pores', 'Sun Damage', 'Hyperpigmentation & Dark Spots'],
+    resultImage: photos['../assets/images/src/assets/images/treatment_007.JPG'],
+    resultDescription: 'Microneedling gradually transforms your skin with visible improvements in texture, firmness, and clarity. Most clients notice brighter, smoother results after just one treatment, with optimal outcomes in a series of 3–6 sessions. Adding Platelet-Rich-Plasma (PRP) to your Microneedling session speeds up the healing process and stimulates skin renewal by enhancing collagen and elastin production.',
+    faqs: [... (questions('Laser & Microneedling')?? []),
+    {question: 'What makes the Dermapen® 4 (DP4) different?', answer: 'The DP4 is the only Health Canada-approved microneedling device recognized as the fastest and deepest medical-grade system available. Its patented technology delivers up to 1,920 puncture channels per second and can reach depths of up to 3.0 mm, allowing it to treat everything from fine lines to deep acne scars with greater precision and less downtime than traditional rollers.'},
+    {question: 'Does microneedling hurt?', answer: 'Because the DP4 uses ultra-fine needles and a high-speed motor, the treatment is much more comfortable than older methods. A topical numbing cream is often applied to ensure you feel minimal discomfort.'},
+    {question: 'How long until I see results from microneedling?', answer: 'You may notice a "glow" or improved skin brightness within just a few days. However, because collagen remodeling is a biological process, the most significant improvements in skin firmness and scar reduction typically appear 4 to 6 weeks after treatment. Results continue to build with each subsequent session.'},
+    {question: 'How many microneedling sessions will I need?', answer: 'For general skin rejuvenation, a series of 3 to 4 treatments is usually recommended. If you are targeting deeper concerns like acne scarring or stretch marks, you may require 5 to 6 sessions. Treatments are typically spaced about 4 to 6 weeks apart to allow the skin to fully regenerate.'},
+    {question: 'What is the downtime or recovery like?', answer: `Downtime is minimal. Immediately after, your skin will look and feel like a mild sunburn (redness and tightness).
+
+    Day 1-2: Redness begins to fade.
+
+    Day 3-5: You may experience light flaking as the old skin sheds. Most people return to their normal routine the next day, though we recommend skipping heavy exercise and makeup for the first 24–48 hours.`},
+    {question: 'Is microneedling safe for all skin types?', answer: 'Yes! Unlike many laser treatments that use heat and can cause pigmentation issues in darker skin, microneedling is a mechanical process. It is generally safe for all skin tones and carries a very low risk of post-inflammatory hyperpigmentation.'},
+    {question: 'Who should avoid microneedling?', answer: `While safe for most, microneedling is not recommended for those who:
+
+    - Have active skin infections, cold sores, or cystic acne in the treatment area.
+
+    - Are pregnant or breastfeeding.
+
+    - Have a history of keloid (raised) scarring.
+
+    - Have used Accutane within the last 6 months.`},]
+  },
 } : {};
