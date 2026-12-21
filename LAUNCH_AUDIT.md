@@ -45,3 +45,7 @@ Stakeholder follow-up: Chrome verified all eight restored treatment records and 
 - [ ] Confirm all treatment prices, duration, downtime and minimum spend.
 - [ ] Approve shared booking policies, including refund terms, and treatment-specific applicability.
 - [ ] Verify production build excludes unapproved clinical copy and patient images, and test all treatment routes and keyboard/reduced-motion FAQ behavior.
+
+## Financing review
+- [x] Application URL supplied: https://apply.medicard.com/23369
+- [ ] Verify lender destination, credit-check impact, approval timing, rates, fees and repayment terms; approve financing copy and final imagery before enabling public application CTAs.
