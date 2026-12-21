@@ -1,0 +1,26 @@
+.treatment-hero { background: var(--color-beige); text-align: center; padding: clamp(4rem, 12vw, 9rem) var(--page-padding); }
+.treatment-hero h1 { font-size: clamp(2.75rem, 6vw, 4.8rem); font-weight: 400; margin: 1rem auto 2rem; max-width: 25ch; }
+.treatment-hero .button-link, .treatment-facts .button-link { min-width: min(100%, 14rem); }
+.treatment-overview, .treatment-split { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2rem, 7vw, 6rem); align-items: start; }
+.treatment-overview > * + *, .treatment-split > * + * { margin-block-start: 0; }
+.treatment-facts { background: var(--color-surface); padding: clamp(1.5rem, 4vw, 3rem); box-shadow: 0 8px 32px rgba(48,35,30,.12); }
+.treatment-facts h2 { font-size: 2rem; }
+.treatment-facts .button-link { margin-block-start: 2rem; }
+.treatment-areas { margin-block: 2.5rem; }
+.treatment-areas ul { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; margin-block-start: 1rem; }
+.treatment-areas li { border: var(--border); border-radius: 8px; padding: .35rem .75rem; font-size: .875rem; }
+.treatment-results { background: var(--color-beige); }
+.treatment-results .treatment-split { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; }
+.treatment-results img { display: block; width: 100%; height: auto; border: 6px solid var(--color-surface); box-shadow: 0 8px 32px rgba(48,35,30,.12); }
+.treatment-faq { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.treatment-faq .faq-item button span { transition: transform .2s ease; }
+.treatment-faq .faq-item button[aria-expanded="true"] span { transform: rotate(180deg); }
+.treatment-faq .faq-item [id$="-answer"]:not([hidden]) { animation: treatment-faq-enter .25s ease-out; }
+@keyframes treatment-faq-enter { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+.shared-booking-policies { background: #f7f3ee; }
+.shared-booking-policies h2 { text-align: center; }
+.shared-policy-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; margin-block: 2.5rem; }
+.shared-policy-grid article { border-inline-start: var(--border); padding-inline-start: 1.25rem; }
+.shared-booking-cta { background: var(--color-beige); }
+@media (max-width: 800px) { .treatment-overview, .treatment-split, .treatment-results .treatment-split, .shared-policy-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .treatment-faq .faq-item button span { transition: none; } .treatment-faq .faq-item [id$="-answer"]:not([hidden]) { animation: none; } }
