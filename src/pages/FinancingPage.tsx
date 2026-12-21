@@ -30,7 +30,7 @@ export function FinancingPage() {
             <p className="preview-note">Development preview · Medicard availability, terms and the application link are pending verification.</p>
           </>
         )}
-        <div className="content-actions"><Link className="button-link" to="/contact">Contact the clinic</Link></div>
+        <div className="content-actions"><Link className="button-link" to="/contact">Contact the Clinic</Link></div>
       </section>
     </>
   );
