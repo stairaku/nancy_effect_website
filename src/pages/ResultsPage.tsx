@@ -8,7 +8,7 @@ export function ResultsPage() {
       <section className="content-section">
         <h2>Patient gallery</h2>
         <p className="preview-note">Development preview · Patient photography and publication consent are pending approval.</p>
-        <div className="content-actions"><Link className="button-link" to="/treatments">Browse treatments</Link></div>
+        <div className="content-actions"><Link className="button-link" to="/treatments">Browse Treatments</Link></div>
       </section>
     </>
   );
