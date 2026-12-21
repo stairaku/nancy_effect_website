@@ -2,6 +2,10 @@ import { Link } from 'react-router-dom';
 import injectorPhoto from '../assets/images/nancy-injector.JPG';
 import { PageMetadata } from '../components/PageMetadata';
 
+const storyPhotos = import.meta.glob<string>('../assets/images/nancy-story-*.JPG', { eager: true, query: '?url', import: 'default' });
+const storyMain = storyPhotos['../assets/images/nancy-story-laser.JPG'];
+const storyDetail = storyPhotos['../assets/images/nancy-story-treatment.JPG'];
+
 export function AboutPage() {
   return (
     <>
@@ -34,6 +38,27 @@ export function AboutPage() {
           </div>
         </div>
       </section>
+      {__STAKEHOLDER_PREVIEW__ && (
+        <section className="about-story" aria-labelledby="about-story-heading">
+          <div className={storyMain ? 'content-section about-story__grid' : 'content-section'}>
+            <div className="about-story__copy content-prose">
+              <p className="content-eyebrow">My Story</p>
+              <h2 id="about-story-heading">How It All Started</h2>
+              <p>My journey into medical aesthetics began with a genuine fascination for the art of enhancing natural beauty. What started as a passion for lip enhancement through dermal fillers soon evolved into a deeper appreciation for facial anatomy, balance, and the intricate relationship between aesthetics and confidence.</p>
+              <p>Driven by curiosity and a desire to continually refine my expertise, I pursued further education and training, expanding my knowledge beyond dermal fillers to include neuromodulators and advanced laser treatments. Throughout this journey, I developed a philosophy centered on harmony — understanding how the lips, facial features, and skin complement one another to create a naturally balanced and cohesive appearance.</p>
+              <p>But my passion for aesthetics goes beyond my professional journey. Having experienced my own personal transformation, I understand how meaningful it can be when your outward appearance begins to reflect the person you feel you are within.</p>
+              <p>For me, aesthetic treatments have never been about becoming someone else. They are about embracing who you already are, celebrating your individuality, and thoughtfully enhancing the features that make you uniquely beautiful.</p>
+              <p>This understanding is at the heart of The Nancy Effect™. It is my belief that the most meaningful transformations are those that help you feel more like yourself — confident, authentic, and beautiful, both inside and out.</p>
+            </div>
+            {storyMain && (
+              <div className="about-story__photos">
+                <img className="about-story__main" src={storyMain} alt="Nancy working with laser equipment" loading="lazy" decoding="async" />
+                {storyDetail && <img className="about-story__detail" src={storyDetail} alt="Nancy performing an aesthetic treatment" loading="lazy" decoding="async" />}
+              </div>
+            )}
+          </div>
+        </section>
+      )}
       <section className="content-section content-prose">
         <h2>Meet the Team</h2>
         {__STAKEHOLDER_PREVIEW__ ? (
