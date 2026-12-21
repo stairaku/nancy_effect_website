@@ -7,7 +7,7 @@ export const migratedFAQs = __STAKEHOLDER_PREVIEW__ ? [
     ['How long do results last?', 'The original website estimates approximately three to five months; individual results vary.'],
   ]},
   { topic: 'Dermal Fillers', items: [
-    ['What are dermal fillers?', 'Injectable treatments used to restore or enhance volume and facial contours.'],
+    ['What are dermal fillers and how do they work?', 'Injectable treatments used to restore or enhance volume and facial contours.'],
     ['Which areas can be treated?', 'The original website lists lips, cheeks, jawline, chin, smile lines, under eyes and temples. Suitability requires assessment.'],
     ['How much do fillers cost?', 'The original website lists treatments starting at $650 per syringe; pricing needs confirmation.'],
     ['How many syringes will I need?', 'Nancy will recommend a plan after consultation.'],
