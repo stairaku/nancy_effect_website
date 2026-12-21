@@ -42,13 +42,13 @@ export function AboutPage() {
         <section className="about-story" aria-labelledby="about-story-heading">
           <div className={storyMain ? 'content-section about-story__grid' : 'content-section'}>
             <div className="about-story__copy content-prose">
-              <p className="content-eyebrow">My Story</p>
+              <p className="content-eyebrow">Her Story</p>
               <h2 id="about-story-heading">How It All Started</h2>
-              <p>My journey into medical aesthetics began with a genuine fascination for the art of enhancing natural beauty. What started as a passion for lip enhancement through dermal fillers soon evolved into a deeper appreciation for facial anatomy, balance, and the intricate relationship between aesthetics and confidence.</p>
-              <p>Driven by curiosity and a desire to continually refine my expertise, I pursued further education and training, expanding my knowledge beyond dermal fillers to include neuromodulators and advanced laser treatments. Throughout this journey, I developed a philosophy centered on harmony — understanding how the lips, facial features, and skin complement one another to create a naturally balanced and cohesive appearance.</p>
-              <p>But my passion for aesthetics goes beyond my professional journey. Having experienced my own personal transformation, I understand how meaningful it can be when your outward appearance begins to reflect the person you feel you are within.</p>
-              <p>For me, aesthetic treatments have never been about becoming someone else. They are about embracing who you already are, celebrating your individuality, and thoughtfully enhancing the features that make you uniquely beautiful.</p>
-              <p>This understanding is at the heart of The Nancy Effect™. It is my belief that the most meaningful transformations are those that help you feel more like yourself — confident, authentic, and beautiful, both inside and out.</p>
+              <p>Nancy’s journey into medical aesthetics began with a genuine fascination for the art of enhancing natural beauty. What started as a passion for lip enhancement through dermal fillers soon evolved into a deeper appreciation for facial anatomy, balance, and the intricate relationship between aesthetics and confidence.</p>
+              <p>Driven by curiosity and a commitment to continuous learning, Nancy pursued further education and training, expanding her expertise beyond dermal fillers to include neuromodulators and advanced laser treatments. Throughout this journey, she developed a philosophy centered on harmony — understanding how the lips, facial features, and skin complement one another to create a naturally balanced and cohesive appearance.</p>
+              <p>Her passion for aesthetics, however, extends beyond her professional experience. Having undergone her own personal transformation, Nancy understands firsthand how meaningful it can be when one's outward appearance begins to reflect the person they feel they are within.</p>
+              <p>For Nancy, aesthetic treatments have never been about becoming someone else. They are about embracing individuality, celebrating authentic beauty, and thoughtfully enhancing the features that make each person unique.</p>
+              <p>This personal and professional journey lies at the heart of The Nancy Effect™ — her belief that the most meaningful transformations are those that help individuals feel more like themselves: confident, authentic, and beautiful, both inside and out.</p>
             </div>
             {storyMain && (
               <div className="about-story__photos">
