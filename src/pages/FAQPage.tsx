@@ -37,7 +37,7 @@ export function FAQPage() {
         <div className="faq-group">
           <h2>Appointments and treatments</h2>
           <FAQItem id="appointment" question="How do I ask about an appointment?" isOpen={openQuestion === 'appointment'} onToggle={toggleQuestion}>
-            <p>See <Link to="/book">booking information</Link> for the clinic’s contact options.</p>
+            <p>See <Link to="/book">booking information</Link> for the clinic's contact options.</p>
           </FAQItem>
           <FAQItem id="treatments" question="Where can I find the treatment list?" isOpen={openQuestion === 'treatments'} onToggle={toggleQuestion}>
             <p>Browse the <Link to="/treatments">treatment catalog</Link>.</p>

@@ -31,7 +31,7 @@ export const treatments: Treatment[] = [
       description: "The most commonly used umbrella term for all wrinkle relaxing injections in aesthetics is Botox, which is botulinum toxin. Wrinkle relaxing injections are injected into targeted muscles to reduce the appearance of wrinkles and fine lines.",
       duration: "15–30 minutes",
       downtime: "Mild to none",
-      pricing: "$8 per unit",
+      pricing: "$8 per unit | $150 Minimum Spend",
     } : undefined,
   },
   {
@@ -61,7 +61,7 @@ export const treatments: Treatment[] = [
     category: 'injectables',
     title: 'PRP / PRF Injections',
     review: __STAKEHOLDER_PREVIEW__ ? {
-      description: "Platelet-Rich Plasma (PRP) is a minimally invasive treatment that uses your body’s own healing properties. PRP involves injecting concentrated platelets and plasma from your own blood into the treatment area.",
+      description: "Platelet-Rich Plasma (PRP) is a minimally invasive treatment that uses your body's own healing properties. PRP involves injecting concentrated platelets and plasma from your own blood into the treatment area.",
       duration: "45–60 minutes",
       downtime: "Possible swelling and bruising",
       pricing: "$600 per session",
