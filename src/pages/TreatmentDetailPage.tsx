@@ -9,6 +9,9 @@ import { treatmentDetails } from '../data/treatmentDetails';
 import { NotFoundPage } from './NotFoundPage';
 import './TreatmentDetailPage.css';
 
+const heroImages = import.meta.glob<string>('../assets/images/treatment-details-background.jpg', { eager: true, query: '?url', import: 'default' });
+const heroBackground = heroImages['../assets/images/treatment-details-background.jpg'];
+
 function TreatmentContent({ treatment }: { treatment: Treatment }) {
   const [openQuestion, setOpenQuestion] = useState<string | null>(null);
   const details = treatmentDetails[treatment.slug];
@@ -16,7 +19,7 @@ function TreatmentContent({ treatment }: { treatment: Treatment }) {
   return (
     <>
       <PageMetadata title={treatment.title} description={`Booking and contact information for ${treatment.title} at Nurse Nancy Medical Aesthetics.`} />
-      <section className="treatment-hero">
+      <section className="treatment-hero" style={heroBackground ? { backgroundImage: `url("${heroBackground}")`, backgroundSize: "cover", backgroundPosition: "center", backgroundRepeat: "no-repeat" } : undefined}>
         <p className="content-eyebrow">{treatmentCategoryLabels[treatment.category]}</p>
         <h1>{treatment.title}</h1>
         <Link className="button-link" to="/book">Book Now</Link>
