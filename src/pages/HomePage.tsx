@@ -17,12 +17,12 @@ export function HomePage() {
         eyebrow="The Nancy Effect™"
         title={homeReview?.hero.headline ?? "Nurse Nancy Medical Aesthetics"}
         description={homeReview?.hero.description ?? "Medical aesthetics in New Westminster, BC."}
-        action={{ label: 'Booking information', to: '/book' }}
+        action={{ label: 'Booking Information', to: '/book' }}
       />
       <section className="content-section home-treatments" aria-labelledby="home-treatments-heading">
         <div className="home-treatments__heading">
           <h2 id="home-treatments-heading">Explore Our Treatments</h2>
-          <Link className="button-link" to="/treatments">See all Treatments →</Link>
+          <Link className="button-link" to="/treatments">See All Treatments →</Link>
         </div>
         <div className="home-treatments__grid">
           {homeTreatmentFeatures.map(({ slug, title, links }) => (
@@ -48,7 +48,7 @@ export function HomePage() {
           <p className="content-eyebrow">{homeReview?.about.eyebrow ?? "About the clinic"}</p>
           <h2 id="home-founder-heading">{homeReview?.about.headline ?? "Meet Your Nurse Injector"}</h2>
           <p>{homeReview?.about.description ?? "Meet Nancy Luong, founder of Nurse Nancy Medical Aesthetics."}</p>
-          <Link className="button-link" to="/about">More about Nancy <span aria-hidden="true"> →</span></Link>
+          <Link className="button-link" to="/about">More About Nancy <span aria-hidden="true"> →</span></Link>
         </div>
       </section>
       {homeReview && (
