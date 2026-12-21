@@ -65,8 +65,8 @@ export function BookingPage() {
         </div>
         <div className="booking-options">
           <article className="content-prose"><h3>Book a Laser or Microneedling Treatment</h3>
-            <p>{__STAKEHOLDER_PREVIEW__ ? 'Online booking portal pending confirmation. In the meantime, contact the clinic.' : 'Contact the clinic for booking assistance.'}</p>
-            <a className="button-link" href={clinicContact.phoneHref}>Book Laser / Microneedling</a>
+            <p>For laser and microneedling treatments, book directly through our online portal.</p>
+            <a className="button-link" href="https://nancysmedicalaesthetics.janeapp.com/locations/laser-microneedling/book#staff_member/1">Book Laser / Microneedling</a>
           </article>
           <article className="content-prose"><h3>Book a Medical Aesthetics Treatment</h3>
             <h4>New Clients</h4>
