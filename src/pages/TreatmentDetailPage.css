@@ -26,7 +26,7 @@
 @media (prefers-reduced-motion: reduce) { .treatment-faq .faq-item button span { transition: none; } .treatment-faq .faq-item [id$="-answer"]:not([hidden]) { animation: none; } }
 
 /* Give questions a clear visual hierarchy while retaining the serif heading font. */
-.treatment-faq .faq-item button { font-size: 1.25rem; line-height: 1.4; font-weight: 600; }
+.treatment-faq .faq-item button { font-size: 1rem; line-height: 1.4; font-weight: 600; }
 .treatment-faq .faq-item p { font-size: .875rem; line-height: 1.6; }
 
 .treatment-faq .faq-item p {
