@@ -222,3 +222,10 @@
 .about-story__main { aspect-ratio: 4 / 5; }
 .about-story__detail { position: absolute; inset-inline-start: 0; inset-block-end: 15%; width: 34% !important; aspect-ratio: 2 / 3; }
 @media (max-width: 800px) { .about-story__grid { grid-template-columns: minmax(0, 1fr); } .about-story__photos { width: min(100%, 32rem); margin-inline: auto; } }
+
+.about-booking { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: clamp(2rem, 6vw, 6rem); }
+.about-booking__photo { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 6px solid var(--color-surface); box-shadow: 0 8px 32px rgba(48,35,30,.09); }
+.about-booking__copy { min-width: 0; }
+.about-booking__copy h2 { font-weight: 400; }
+.about-booking__copy .button-link { margin-block-start: 1.5rem; min-width: min(100%, 12rem); border-radius: 5px; }
+@media (max-width: 800px) { .about-booking { grid-template-columns: minmax(0, 1fr); } .about-booking__photo { max-width: 28rem; margin-inline: auto; } }
