@@ -5,6 +5,8 @@ import { PageMetadata } from '../components/PageMetadata';
 import { clinicContact } from '../data/clinicContact';
 import { homeReview, homeTreatmentFeatures } from '../data/homeContent';
 
+const treatmentPhotos = import.meta.glob<string>('../assets/images/*.webp', { eager: true, query: '?url', import: 'default' });
+
 export function HomePage() {
   const description = 'Explore treatments and contact Nurse Nancy Medical Aesthetics in New Westminster, BC.';
 
@@ -17,19 +19,23 @@ export function HomePage() {
         description={homeReview?.hero.description ?? "Medical aesthetics in New Westminster, BC."}
         action={{ label: 'Booking information', to: '/book' }}
       />
-      <section className="content-section">
-        <h2>Explore Our Treatments</h2>
-        <div className="content-grid">
+      <section className="content-section home-treatments" aria-labelledby="home-treatments-heading">
+        <div className="home-treatments__heading">
+          <h2 id="home-treatments-heading">Explore Our Treatments</h2>
+          <Link className="button-link" to="/treatments">See all treatments →</Link>
+        </div>
+        <div className="home-treatments__grid">
           {homeTreatmentFeatures.map(({ slug, title }) => (
-            <article className="content-card" key={slug}>
+            <article className="home-treatments__item" key={slug}>
+              {treatmentPhotos[`../assets/images/${slug}.webp`] && (
+                <img src={treatmentPhotos[`../assets/images/${slug}.webp`]} alt="" width="600" height="600" loading="lazy" decoding="async" />
+              )}
               <h3>{title}</h3>
               {homeReview && <p>{homeReview.featureDescriptions[slug]}</p>}
             </article>
           ))}
         </div>
-        <div className="content-actions">
-          <Link className="button-link" to="/treatments">Browse all treatments</Link>
-        </div>
+        <p className="home-treatments__note">Illustrative imagery; not actual patient results.</p>
       </section>
       <section className="content-section home-founder" aria-labelledby="home-founder-heading">
         <img className="home-founder__portrait" src={injectorPhoto} alt="Portrait of the clinic founder" loading="lazy" decoding="async" />
