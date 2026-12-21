@@ -25,8 +25,9 @@
 @media (max-width: 800px) { .treatment-overview, .treatment-split, .treatment-results .treatment-split, .shared-policy-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .treatment-faq .faq-item button span { transition: none; } .treatment-faq .faq-item [id$="-answer"]:not([hidden]) { animation: none; } }
 
-/* Match question and answer typography without changing their font families. */
-.treatment-faq .faq-item button, .treatment-faq .faq-item p { font-size: .875rem; line-height: 1.6; }
+/* Give questions a clear visual hierarchy while retaining the serif heading font. */
+.treatment-faq .faq-item button { font-size: 1.25rem; line-height: 1.4; font-weight: 600; }
+.treatment-faq .faq-item p { font-size: .875rem; line-height: 1.6; }
 
 .treatment-faq .faq-item p {
   white-space: pre-line;
