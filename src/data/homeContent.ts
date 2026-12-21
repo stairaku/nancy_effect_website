@@ -1,8 +1,8 @@
 // Draft migration from Squarespace homepage. Confirm details with Nancy before publishing.
 export const homeTreatmentFeatures = [
-  { slug: 'facial-balancing', title: 'Facial Balancing' },
-  { slug: 'body-contouring', title: 'Body Contouring' },
-  { slug: 'skin-tightening', title: 'Skin Tightening' },
+  { slug: 'facial-balancing', title: 'Facial Balancing', links: [{ slug: 'neuromodulators', label: 'Explore Wrinkle Treatments' }, { slug: 'dermal-fillers', label: 'Explore Filler' }] },
+  { slug: 'body-contouring', title: 'Body Contouring', links: [{ slug: 'fat-dissolving-injections', label: 'Explore Fat Dissolving' }] },
+  { slug: 'skin-tightening', title: 'Skin Tightening', links: [{ slug: 'fotona-laser-skin-treatments', label: 'Explore Laser Treatments' }] },
 ] as const;
 
 export const homeReview = __STAKEHOLDER_PREVIEW__ ? {

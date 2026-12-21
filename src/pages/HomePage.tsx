@@ -25,13 +25,18 @@ export function HomePage() {
           <Link className="button-link" to="/treatments">See all Treatments →</Link>
         </div>
         <div className="home-treatments__grid">
-          {homeTreatmentFeatures.map(({ slug, title }) => (
+          {homeTreatmentFeatures.map(({ slug, title, links }) => (
             <article className="home-treatments__item" key={slug}>
               {treatmentPhotos[`../assets/images/${slug}.webp`] && (
                 <img src={treatmentPhotos[`../assets/images/${slug}.webp`]} alt="" width="600" height="600" loading="lazy" decoding="async" />
               )}
               <h3>{title}</h3>
               {homeReview && <p>{homeReview.featureDescriptions[slug]}</p>}
+              <div className="home-treatments__links">
+                {links.map(link => (
+                  <Link key={link.slug} to={`/treatments/${link.slug}`}>{link.label}</Link>
+                ))}
+              </div>
             </article>
           ))}
         </div>
