@@ -1,37 +1,77 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { PageHero } from '../components/PageHero';
+import { PageMetadata } from '../components/PageMetadata';
+import { FAQItem } from '../components/FAQItem';
+import clinicPhoto from '../assets/images/clinic001.JPG';
+
+const applicationUrl = 'https://apply.medicard.com/23369';
+const photos = import.meta.glob<string>('../assets/images/{financing-photo.jpg,financing-photo.JPG,facial-balancing.webp,treatment-details-background.jpg}', { eager: true, query: '?url', import: 'default' });
+const background = photos['../assets/images/treatment-details-background.jpg'];
+const financingPhoto = photos['../assets/images/financing-photo.jpg'] ?? photos['../assets/images/financing-photo.JPG'] ?? photos['../assets/images/facial-balancing.webp'];
+
+const steps = __STAKEHOLDER_PREVIEW__ ? [
+  { question: 'Step 1: Apply in Minutes', answer: 'Complete your application directly through Medicard to find out whether you qualify.' },
+  { question: 'Step 2: Get Approved Fast', answer: 'Medicard reviews your application and communicates its decision. Approval and timing depend on eligibility.' },
+  { question: 'Step 3: Choose Your Plan', answer: 'Review the available payment options, interest rates, fees and repayment terms before choosing a plan.' },
+  { question: 'Step 4: Book Your Treatment', answer: 'Once financing is confirmed, contact the clinic to arrange your appointment and discuss your treatment plan.' },
+  { question: 'Step 5: Enjoy the Results', answer: 'Follow your personalized treatment and aftercare plan, and make payments according to your financing agreement.' },
+] : [];
+
+function ApplyNow() {
+  return <a className="button-link" href={applicationUrl}>Apply Now</a>;
+}
 
 export function FinancingPage() {
+  const [openStep, setOpenStep] = useState<string | null>('financing-step-0');
+
   return (
     <>
-      <PageHero
-        title={__STAKEHOLDER_PREVIEW__ ? "Medicard: Finance Your Treatment" : "Financing"}
-        description={__STAKEHOLDER_PREVIEW__
-          ? "Explore financing options for eligible aesthetic treatments."
-          : "Contact the clinic for information about payment options."}
-      />
-      <section className="content-section">
-        {__STAKEHOLDER_PREVIEW__ ? (
-          <div className="content-prose">
-            <h2>Financing Made Simple</h2>
-            <p>The original website describes an application and approval process through Medicard.</p>
-            <ol>
-              <li><strong>Apply:</strong> Submit an application to Medicard.</li>
-              <li><strong>Approval:</strong> Medicard reviews your application and eligibility.</li>
-              <li><strong>Choose a plan:</strong> Review available repayment terms and costs.</li>
-              <li><strong>Book:</strong> Contact Nancy’s Medical Aesthetics after financing is confirmed.</li>
-              <li><strong>Repay:</strong> Follow the agreed payment schedule with the lender.</li>
-            </ol>
-            <p><strong>Important:</strong> Rates, credit-check impact, approval timing, loan limits and financing terms must be verified directly with Medicard before publication. No application link has been added until the original URL is verified.</p>
-          </div>
-        ) : (
-          <>
-            <h2>Payment inquiries</h2>
-            <p className="preview-note">Development preview · Medicard availability, terms and the application link are pending verification.</p>
-          </>
-        )}
-        <div className="content-actions"><Link className="button-link" to="/contact">Contact the Clinic</Link></div>
+      <PageMetadata title="Financing" description="Explore payment and financing information at Nurse Nancy Medical Aesthetics." />
+      <section className="financing-hero" style={background ? { backgroundImage: `linear-gradient(rgba(247,243,238,.55), rgba(247,243,238,.55)), url("${background}")` } : undefined}>
+        <div className="content-section content-prose">
+          <h1>Medicard: Finance Your Treatment</h1>
+          {__STAKEHOLDER_PREVIEW__ ? <>
+            <ul>
+              <li>Explore pre-approval options</li>
+              <li>Application review through Medicard</li>
+              <li>Monthly payment options</li>
+              <li>Flexible repayment plans, subject to eligibility</li>
+            </ul>
+            <ApplyNow />
+          </> : <>
+            <p>Contact the clinic for information about available payment options.</p>
+            <Link className="button-link" to="/contact">Contact the Clinic</Link>
+          </>}
+        </div>
       </section>
+      {__STAKEHOLDER_PREVIEW__ && <>
+        <section className="content-section financing-process">
+          <div className="content-prose">
+            <p className="content-eyebrow">Your Financing Journey</p>
+            <h2>Financing Made Simple</h2>
+            <p>Explore the application process and choose the option that works for your budget.</p>
+            <div className="financing-steps">
+              {steps.map(({ question, answer }, index) => {
+                const id = `financing-step-${index}`;
+                return <FAQItem key={id} id={id} question={question} isOpen={openStep === id} onToggle={value => setOpenStep(current => current === value ? null : value)}><p>{answer}</p></FAQItem>;
+              })}
+            </div>
+            <ApplyNow />
+          </div>
+          {financingPhoto && <img className="financing-photo" src={financingPhoto} alt="" loading="lazy" decoding="async" />}
+        </section>
+        <section className="shared-booking-cta">
+          <div className="content-section about-booking">
+            <img className="about-booking__photo" src={clinicPhoto} alt="Treatment room at Nurse Nancy Medical Aesthetics" loading="lazy" decoding="async" />
+            <div className="about-booking__copy content-prose">
+              <h2>Why Wait for Your Transformation?</h2>
+              <p>Explore financing options that fit your budget and make an informed decision about your aesthetic journey.</p>
+              <p>Financing is subject to lender approval and applicable terms. Review the total cost and repayment obligations before applying.</p>
+              <ApplyNow />
+            </div>
+          </div>
+        </section>
+      </>}
     </>
   );
 }
