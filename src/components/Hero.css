@@ -26,10 +26,7 @@
   color: #fff;
   margin-block-start: var(--space-medium);
 }
-.hero .button-link { background: #faf9f7; color: #30231e; }
-.hero .button-link:hover { background: #e5e0db; }
-.hero .hero__secondary { background: transparent; border-color: #fff; color: #fff; }
-.hero .hero__secondary:hover { background: #faf9f7; color: #30231e; }
+.hero .button-link:hover { background: #faf9f7; color: #171717; border-color: #171717; }
 .hero .button-link:focus-visible { outline-color: #fff; }
 @media (max-width: 700px) {
   .hero { min-height: max(38rem, 82svh); }
