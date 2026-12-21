@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import injectorPhoto from '../assets/images/nancy-injector.JPG';
+import clinicPhoto from '../assets/images/clinic001.JPG';
 import { PageMetadata } from '../components/PageMetadata';
 
 const storyPhotos = import.meta.glob<string>(['../assets/images/nancy-story-*.JPG', '../assets/images/nancy-story-*.jpg'], { eager: true, query: '?url', import: 'default' });
@@ -71,6 +72,14 @@ export function AboutPage() {
         ) : (
           <p className="preview-note">Development preview · Team biographies, roles and portraits are pending approval.</p>
         )}
+      </section>
+      <section className="content-section about-booking" aria-labelledby="about-booking-heading">
+        <img className="about-booking__photo" src={clinicPhoto} alt="Treatment room at Nurse Nancy Medical Aesthetics" loading="lazy" decoding="async" />
+        <div className="about-booking__copy content-prose">
+          <h2 id="about-booking-heading">Ready for a Nurse’s Touch?</h2>
+          <p>Experience a thoughtful, personalized approach to medical aesthetics, where your comfort, confidence, and individual beauty come first. Together, let’s work towards natural-looking results that help you feel like the best version of yourself.</p>
+          <Link className="button-link" to="/book">Book Now</Link>
+        </div>
       </section>
     </>
   );
