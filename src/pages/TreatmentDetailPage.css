@@ -28,3 +28,6 @@
 /* Match question and answer typography without changing their font families. */
 .treatment-faq .faq-item button, .treatment-faq .faq-item p { font-size: .875rem; line-height: 1.6; }
 
+.treatment-faq .faq-item p {
+  white-space: pre-line;
+}
