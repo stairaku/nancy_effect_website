@@ -11,7 +11,7 @@ export function NotFoundPage({ treatment = false }: { treatment?: boolean }) {
       />
       <div className="content-section">
         <div className="content-actions">
-          <Link className="button-link" to="/treatments">Browse treatments</Link>
+          <Link className="button-link" to="/treatments">Browse Treatments</Link>
           <Link to="/">Go to homepage</Link>
         </div>
       </div>
