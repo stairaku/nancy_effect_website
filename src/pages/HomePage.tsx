@@ -1,3 +1,4 @@
+import injectorPhoto from '../assets/images/nancy-injector.JPG';
 import { Link } from 'react-router-dom';
 import { Hero } from '../components/Hero';
 import { PageMetadata } from '../components/PageMetadata';
@@ -30,11 +31,14 @@ export function HomePage() {
           <Link className="button-link" to="/treatments">Browse all treatments</Link>
         </div>
       </section>
-      <section className="content-section">
-        <p className="content-eyebrow">{homeReview?.about.eyebrow ?? "About the clinic"}</p>
-        <h2>{homeReview?.about.headline ?? "Meet Your Nurse Injector"}</h2>
-        <p>{homeReview?.about.description ?? "Meet Nancy Luong, founder of Nurse Nancy Medical Aesthetics."}</p>
-        <Link to="/about">About Nancy</Link>
+      <section className="content-section home-founder" aria-labelledby="home-founder-heading">
+        <img className="home-founder__portrait" src={injectorPhoto} alt="Portrait of the clinic founder" loading="lazy" decoding="async" />
+        <div className="home-founder__copy">
+          <p className="content-eyebrow">{homeReview?.about.eyebrow ?? "About the clinic"}</p>
+          <h2 id="home-founder-heading">{homeReview?.about.headline ?? "Meet Your Nurse Injector"}</h2>
+          <p>{homeReview?.about.description ?? "Meet Nancy Luong, founder of Nurse Nancy Medical Aesthetics."}</p>
+          <Link className="button-link" to="/about">More about Nancy <span aria-hidden="true"> →</span></Link>
+        </div>
       </section>
       {homeReview && (
         <section className="content-section">
