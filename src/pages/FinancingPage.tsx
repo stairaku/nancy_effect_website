@@ -10,11 +10,11 @@ const background = photos['../assets/images/treatment-details-background.jpg'];
 const financingPhoto = photos['../assets/images/financing-photo.jpg'] ?? photos['../assets/images/financing-photo.JPG'] ?? photos['../assets/images/facial-balancing.webp'];
 
 const steps = __STAKEHOLDER_PREVIEW__ ? [
-  { question: 'Step 1: Apply in Minutes', answer: 'Complete your application directly through Medicard to find out whether you qualify.' },
-  { question: 'Step 2: Get Approved Fast', answer: 'Medicard reviews your application and communicates its decision. Approval and timing depend on eligibility.' },
-  { question: 'Step 3: Choose Your Plan', answer: 'Review the available payment options, interest rates, fees and repayment terms before choosing a plan.' },
-  { question: 'Step 4: Book Your Treatment', answer: 'Once financing is confirmed, contact the clinic to arrange your appointment and discuss your treatment plan.' },
-  { question: 'Step 5: Enjoy the Results', answer: 'Follow your personalized treatment and aftercare plan, and make payments according to your financing agreement.' },
+  { question: 'Step 1: Apply in Minutes', answer: 'Apply on here to start. It’s fast, easy, and won\'t affect your credit score to see if you qualify.'},
+  { question: 'Step 2: Get Approved Fast', answer: 'Most applicants are approved the same day for amounts up to $40,000. No down payment is required for most plans.' },
+  { question: 'Step 3: Choose Your Plan', answer: 'Pick a monthly payment that fits your lifestyle. Medicard offers flexible terms from 6 months to 6 years.' },
+  { question: 'Step 4: Book Your Treatment', answer: 'Once approved, Medicard sends the funds directly to us. Simply reach out to schedule your appointment, and we’ll handle the rest!' },
+  { question: 'Step 5: Enjoy the Results', answer: 'Get your procedure now and pay over time with easy, stress-free monthly installments.' },
 ] : [];
 
 function ApplyNow() {
