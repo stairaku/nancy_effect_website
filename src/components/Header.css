@@ -40,10 +40,8 @@
 .site-nav-toggle { display: none; }
 .site-nav a:hover, .site-nav a[aria-current="page"], .site-nav button:hover { text-decoration: underline; }
 .site-nav .button-link { min-height: 44px; }
-.site-nav .button-link:hover, .site-nav .button-link[aria-current="page"] {
-  background: var(--color-accent);
-  text-decoration: none;
-}
+.site-nav .button-link[aria-current="page"] { text-decoration: none; }
+.site-nav .button-link:hover { background: transparent; color: #171717; border-color: #171717; text-decoration: none; }
 .site-nav__panel {
   position: absolute;
   inset-inline: max(var(--page-padding), calc((100% - var(--page-width)) / 2));
