@@ -1,5 +1,5 @@
 .booking-questions {
-  background: var(--color-background) url('../assets/images/treatment-details-background.jpg') center / cover no-repeat;
+  background: var(--color-background);
 }
 
 .booking-questions .booking-questions__layout {
