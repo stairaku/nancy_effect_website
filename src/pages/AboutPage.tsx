@@ -20,7 +20,7 @@ export function AboutPage() {
             <h2>Nancy Luong{__STAKEHOLDER_PREVIEW__ ? ' | Founder & Nurse Injector' : ''}</h2>
             {__STAKEHOLDER_PREVIEW__ ? (
               <>
-                <p>Nancy Luong is the passionate founder of Nurse Nancy Medical Aesthetics, where medical aesthetics meets a deeply personal approach to beauty and well-being.</p>
+                <p>Nancy Luong is the passionate founder of Nurse Nancy Medical Aesthetics and the creator of The Nancy Effect™ — a philosophy that brings together medical aesthetics, personalized care, and a deep appreciation for individual beauty. Her vision is to help each person feel confident, empowered, and authentically beautiful, inside and out.</p>
                 <p>With a genuine passion for aesthetic medicine and a commitment to continuous learning, Nancy combines her knowledge of aesthetic treatments with an artistic eye and a thoughtful, individualized approach to care. She believes that every face tells a unique story, and that beauty should never be defined by a one-size-fits-all standard.</p>
                 <p>For Nancy, the journey begins with listening. Understanding your concerns, aspirations, and what feeling beautiful means to you is at the heart of her approach. She recognizes how meaningful it can be to feel comfortable in your own skin and how closely our outward appearance can be connected to our inner sense of confidence.</p>
                 <p>Her philosophy is not about changing who you are, but about celebrating your individuality, enhancing your natural beauty, and helping you feel more connected to the best version of yourself.</p>
