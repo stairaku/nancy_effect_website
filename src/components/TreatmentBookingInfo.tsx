@@ -16,7 +16,7 @@ export function TreatmentBookingInfo() {
         <p>Contact the clinic for appointment inquiries.</p>
       )}
       <div className="content-actions">
-        <Link className="button-link" to="/book">Booking information</Link>
+        <Link className="button-link" to="/book">Booking Information</Link>
         <a href={clinicContact.phoneHref}>Call {clinicContact.phoneDisplay}</a>
       </div>
     </section>
