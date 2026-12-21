@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
+import { BookingPolicies } from '../components/BookingPolicies';
 import { PageHero } from '../components/PageHero';
 import { clinicContact } from '../data/clinicContact';
 
@@ -82,18 +83,8 @@ export function BookingPage() {
       </section>
       {__STAKEHOLDER_PREVIEW__ && <>
         <NewClientInquiry />
+        <BookingPolicies />
         <section className="content-section content-section--narrow">
-          <h2>Booking Policies</h2>
-          <h3>Deposit Requirement</h3>
-          <p>The original website states that all new and existing clients require a $157.50 non-refundable deposit, applied toward treatment.</p>
-          <h3>Appointment Availability</h3>
-          <p>Appointments are only confirmed when the deposit is received; quoted availability can change.</p>
-          <h3>Cancellation Policy</h3>
-          <p>At least 48 hours’ notice is required; cancellations within that window forfeit the deposit.</p>
-          <h3>Rescheduling Policy</h3>
-          <p>One reschedule is permitted without forfeiting the deposit when requested at least 48 hours in advance. A second reschedule forfeits the deposit.</p>
-          <h3>Late / No-Show Policy</h3>
-          <p>The original site provides a 15-minute grace period and describes deposit forfeiture for arrivals after 15 minutes. Specific handling of arrivals within the grace period depends on the next client’s arrival.</p>
           <h2>Questions Before Booking?</h2>
           <p>Call or text <a href={clinicContact.phoneHref}>{clinicContact.phoneDisplay}</a> · {clinicContact.hours}</p>
         </section>
