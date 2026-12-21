@@ -20,7 +20,7 @@ export function ContactPage() {
             <p><a href={clinicContact.instagramUrl}>Instagram {clinicContact.instagramHandle}</a></p>
           </section>
         </div>
-        <div className="content-actions"><Link className="button-link" to="/book">Booking information</Link></div>
+        <div className="content-actions"><Link className="button-link" to="/book">Booking Information</Link></div>
       </section>
       {__STAKEHOLDER_PREVIEW__ && (
         <section className="content-section content-section--narrow">
