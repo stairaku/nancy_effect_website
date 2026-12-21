@@ -31,7 +31,9 @@ Stakeholder follow-up: Chrome verified all eight restored treatment records and 
 ## Nancy review — booking and pricing TODOs
 
 - [ ] Confirm whether any treatment prices, packages or deposit amounts have changed.
-- [ ] Supply and verify the direct laser/microneedling booking portal URL; current CTA calls the clinic.
+- [x] Supply the direct laser/microneedling booking portal URL: https://nancysmedicalaesthetics.janeapp.com/locations/laser-microneedling/book#staff_member/1
+- [ ] Verify the Jane booking handoff in browser before launch.
+- [ ] Ask Nancy whether her existing Jane account supports pre-booking inquiries or secure intake for prospective clients.
 - [ ] Confirm inquiry recipient, approved secure intake platform and authorized staff access. Do not assume ordinary email is appropriate for health-related information; review BC privacy obligations, retention, consent and secure transmission.
 - [ ] Approve inquiry fields, optional marketing consent, privacy notice, consultation steps, clinic-credit policy and two-business-day response promise.
 - [ ] Implement secure submission, server-side validation, abuse prevention, failure/retry handling and confirmation only after successful receipt. Test end to end with fictional data.
