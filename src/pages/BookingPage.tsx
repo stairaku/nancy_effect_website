@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { BookingPolicies } from '../components/BookingPolicies';
 import { PageHero } from '../components/PageHero';
 import { clinicContact } from '../data/clinicContact';
+import './BookingPage.css';
 
 function NewClientInquiry() {
   const [submitted, setSubmitted] = useState(false);
@@ -84,9 +85,20 @@ export function BookingPage() {
       {__STAKEHOLDER_PREVIEW__ && <>
         <NewClientInquiry />
         <BookingPolicies />
-        <section className="content-section content-section--narrow">
-          <h2>Questions Before Booking?</h2>
-          <p>Call or text <a href={clinicContact.phoneHref}>{clinicContact.phoneDisplay}</a> · {clinicContact.hours}</p>
+        <section className="booking-questions" aria-labelledby="booking-questions-heading">
+          <div className="content-section booking-questions__layout">
+            <div className="content-prose">
+              <h2 id="booking-questions-heading">Still Have Questions Before You Book?</h2>
+              <div className="content-actions">
+                <Link className="button-link" to="/faq">Go to FAQs</Link>
+              </div>
+            </div>
+            <div className="content-prose">
+              <p><strong>Call or Text:</strong> <a href={clinicContact.phoneHref}>{clinicContact.phoneDisplay}</a></p>
+              <p><strong>Hours:</strong> {clinicContact.hours.replace(', ', ' | ')}</p>
+              <p><strong>Message on Instagram:</strong> <a href={clinicContact.instagramUrl}>{clinicContact.instagramHandle}</a></p>
+            </div>
+          </div>
         </section>
       </>}
     </>
