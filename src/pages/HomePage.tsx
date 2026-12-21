@@ -22,7 +22,7 @@ export function HomePage() {
       <section className="content-section home-treatments" aria-labelledby="home-treatments-heading">
         <div className="home-treatments__heading">
           <h2 id="home-treatments-heading">Explore Our Treatments</h2>
-          <Link className="button-link" to="/treatments">See all treatments →</Link>
+          <Link className="button-link" to="/treatments">See all Treatments →</Link>
         </div>
         <div className="home-treatments__grid">
           {homeTreatmentFeatures.map(({ slug, title }) => (
