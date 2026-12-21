@@ -18,7 +18,7 @@ export function HomePage() {
         action={{ label: 'Booking information', to: '/book' }}
       />
       <section className="content-section">
-        <h2>Explore treatments</h2>
+        <h2>Explore Our Treatments</h2>
         <div className="content-grid">
           {homeTreatmentFeatures.map(({ slug, title }) => (
             <article className="content-card" key={slug}>
