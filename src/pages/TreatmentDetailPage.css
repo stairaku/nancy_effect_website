@@ -17,10 +17,10 @@
 .treatment-faq .faq-item button[aria-expanded="true"] span { transform: rotate(180deg); }
 .treatment-faq .faq-item [id$="-answer"]:not([hidden]) { animation: treatment-faq-enter .25s ease-out; }
 @keyframes treatment-faq-enter { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
-.shared-booking-policies { background: #f7f3ee; }
+
 .shared-booking-policies h2 { text-align: center; }
 .shared-policy-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; margin-block: 2.5rem; }
 .shared-policy-grid article { border-inline-start: var(--border); padding-inline-start: 1.25rem; }
-.shared-booking-cta { background: var(--color-beige); }
+
 @media (max-width: 800px) { .treatment-overview, .treatment-split, .treatment-results .treatment-split, .shared-policy-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .treatment-faq .faq-item button span { transition: none; } .treatment-faq .faq-item [id$="-answer"]:not([hidden]) { animation: none; } }
