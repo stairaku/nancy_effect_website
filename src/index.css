@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  --color-background: #f8f5ef;
-  --color-surface: #fffdf8;
-  --color-beige: #eee4d9;
+  --color-background: #f5f3f0;
+  --color-surface: #faf9f7;
+  --color-beige: #e5e0db;
   --color-text: #30231e;
   --color-text-soft: #62514a;
   --color-accent: #755348;
-  --color-border: #d9c9ba;
+  --color-border: #d6d0ca;
   --color-footer: #30231E;
   --color-footer-text: #f5efe7;
   --font-body: Inter, Arial, sans-serif;
