@@ -1,6 +1,7 @@
 export const treatmentCategoryLabels = {
   injectables: 'Injectables',
-  laser: 'Laser',
+  face: 'Advanced Laser Treatments',
+  nancy: 'The Nancy Effect ™',
   microneedling: 'Microneedling',
 } as const;
 
