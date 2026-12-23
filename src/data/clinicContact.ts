@@ -10,7 +10,7 @@ export const clinicContact = {
   emailHref: `mailto:${email}`,
   instagramHandle: '@nurseinjectornancy',
   instagramUrl: 'https://www.instagram.com/nurseinjectornancy/',
-  hours: 'Monday–Friday, 10:00 AM–5:00 PM',
+  hours: 'Monday-Friday, 10:00 AM-5:00 PM',
 } as const;
 
 export const clinicDirections = {

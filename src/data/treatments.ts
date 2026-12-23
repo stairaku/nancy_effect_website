@@ -66,28 +66,6 @@ export const treatments: Treatment[] = [
     } : undefined,
   },
   {
-    slug: 'fat-dissolving-injections',
-    category: 'injectables',
-    title: 'Fat-Dissolving Injections',
-    review: __STAKEHOLDER_PREVIEW__ ? {
-      description: "Lipodissolve is an injectable fat-reduction treatment composed of a blend of phosphatidylcholine and deoxycholate, used to dissolve localized fat deposits and refine contours.",
-      duration: "45-60 minutes",
-      downtime: "Extensive swelling and bruising for at least two weeks",
-      pricing: "Starting at $750 per session",
-    } : undefined,
-  },
-  {
-    slug: 'fotona-laser-hair-removal',
-    category: 'laser',
-    title: 'Fotona Laser Hair Removal',
-    review: __STAKEHOLDER_PREVIEW__ ? {
-      description: "Laser hair removal with the Fotona system utilizes Nd:YAG laser technology to reduce unwanted hair by targeting hair follicles.",
-      duration: "45-60 minutes",
-      downtime: "Little to none",
-      pricing: "Starting at $120 per session",
-    } : undefined,
-  },
-  {
     slug: 'fotona-laser-skin-treatments',
     category: 'laser',
     title: 'Fotona Laser Skin Treatments',
